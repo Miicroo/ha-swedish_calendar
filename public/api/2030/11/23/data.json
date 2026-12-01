@@ -1,0 +1,19 @@
+{
+  "startdatum": "2030-11-23",
+  "slutdatum": "2030-11-23",
+  "dagar": [
+    {
+      "datum": "2030-11-23",
+      "veckodag": "Lördag",
+      "arbetsfri dag": "Ja",
+      "röd dag": "Nej",
+      "vecka": "47",
+      "dag i vecka": "6",
+      "namnsdag": [
+        "Klemens"
+      ],
+      "flaggdag": "",
+      "dag före arbetsfri helgdag": "Nej"
+    }
+  ]
+}

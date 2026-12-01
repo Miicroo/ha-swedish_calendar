@@ -1,0 +1,19 @@
+{
+  "startdatum": "2030-11-28",
+  "slutdatum": "2030-11-28",
+  "dagar": [
+    {
+      "datum": "2030-11-28",
+      "veckodag": "Torsdag",
+      "arbetsfri dag": "Nej",
+      "röd dag": "Nej",
+      "vecka": "48",
+      "dag i vecka": "4",
+      "namnsdag": [
+        "Malte"
+      ],
+      "flaggdag": "",
+      "dag före arbetsfri helgdag": "Nej"
+    }
+  ]
+}
