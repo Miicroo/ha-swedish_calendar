@@ -1,0 +1,19 @@
+{
+  "startdatum": "2030-12-21",
+  "slutdatum": "2030-12-21",
+  "dagar": [
+    {
+      "datum": "2030-12-21",
+      "veckodag": "Lördag",
+      "arbetsfri dag": "Ja",
+      "röd dag": "Nej",
+      "vecka": "51",
+      "dag i vecka": "6",
+      "namnsdag": [
+        "Tomas"
+      ],
+      "flaggdag": "",
+      "dag före arbetsfri helgdag": "Nej"
+    }
+  ]
+}
