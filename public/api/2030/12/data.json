@@ -311,6 +311,20 @@
       ],
       "flaggdag": "Drottning Silvias födelsedag",
       "dag före arbetsfri helgdag": "Ja"
+    },
+    {
+      "datum": "2030-12-24",
+      "veckodag": "Tisdag",
+      "arbetsfri dag": "Ja",
+      "röd dag": "Nej",
+      "vecka": "52",
+      "dag i vecka": "2",
+      "namnsdag": [
+        "Eva"
+      ],
+      "flaggdag": "",
+      "helgdag": "Julafton",
+      "dag före arbetsfri helgdag": "Nej"
     }
   ]
 }
