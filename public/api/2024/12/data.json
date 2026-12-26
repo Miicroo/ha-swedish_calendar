@@ -3,18 +3,6 @@
   "slutdatum": "2024-12-31",
   "dagar": [
     {
-      "datum": "2024-12-25",
-      "veckodag": "Onsdag",
-      "arbetsfri dag": "Ja",
-      "röd dag": "Ja",
-      "vecka": "52",
-      "dag i vecka": "3",
-      "namnsdag": [],
-      "flaggdag": "Juldagen",
-      "helgdag": "Juldagen",
-      "dag före arbetsfri helgdag": "Nej"
-    },
-    {
       "datum": "2024-12-26",
       "veckodag": "Torsdag",
       "arbetsfri dag": "Ja",
