@@ -337,6 +337,21 @@
       "flaggdag": "Juldagen",
       "helgdag": "Juldagen",
       "dag före arbetsfri helgdag": "Nej"
+    },
+    {
+      "datum": "2030-12-26",
+      "veckodag": "Torsdag",
+      "arbetsfri dag": "Ja",
+      "röd dag": "Ja",
+      "vecka": "52",
+      "dag i vecka": "4",
+      "namnsdag": [
+        "Stefan",
+        "Staffan"
+      ],
+      "flaggdag": "",
+      "helgdag": "Annandag jul",
+      "dag före arbetsfri helgdag": "Nej"
     }
   ]
 }
