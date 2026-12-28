@@ -4948,6 +4948,20 @@
       "flaggdag": "",
       "helgdag": "Annandag jul",
       "dag före arbetsfri helgdag": "Nej"
+    },
+    {
+      "datum": "2030-12-27",
+      "veckodag": "Fredag",
+      "arbetsfri dag": "Nej",
+      "röd dag": "Nej",
+      "vecka": "52",
+      "dag i vecka": "5",
+      "namnsdag": [
+        "Johannes",
+        "Johan"
+      ],
+      "flaggdag": "",
+      "dag före arbetsfri helgdag": "Nej"
     }
   ]
 }
