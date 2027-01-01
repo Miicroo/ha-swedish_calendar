@@ -5003,6 +5003,20 @@
       ],
       "flaggdag": "",
       "dag före arbetsfri helgdag": "Ja"
+    },
+    {
+      "datum": "2030-12-31",
+      "veckodag": "Tisdag",
+      "arbetsfri dag": "Ja",
+      "röd dag": "Nej",
+      "vecka": "1",
+      "dag i vecka": "2",
+      "namnsdag": [
+        "Sylvester"
+      ],
+      "flaggdag": "",
+      "helgdag": "Nyårsafton",
+      "dag före arbetsfri helgdag": "Nej"
     }
   ]
 }
